@@ -1,5 +1,3 @@
-# Hi, I’m Caio :)
-
 I'm a student of Computer Science at the Federal University of Santa Catarina (UFSC);
 
 
